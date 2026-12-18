@@ -1,0 +1,8 @@
+{
+  "name": "operation-zero",
+  "version": "0.1.0",
+  "description": "OPERATION ZERO - browser tactical FPS (Phase 1: menu & UI)",
+  "scripts": { "start": "node server/index.js" },
+  "dependencies": { "socket.io": "^4.7.5" },
+  "engines": { "node": ">=16" }
+}
